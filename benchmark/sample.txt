@@ -1,0 +1,31 @@
+NOTA: Este es un fragmento de muestra MUY corto, solo para que el benchmark
+arranque sin errores. Para resultados representativos, reemplaza este archivo por
+un documento real y extenso (un libro, informe o transcripción en .txt).
+
+---
+
+El señor y la señora Dursley, que vivían en el número 4 de Privet Drive, estaban
+orgullosos de decir que eran muy normales, afortunadamente. El señor Dursley era
+el director de una empresa llamada Grunnings, que fabricaba taladros. Era un
+hombre corpulento y rollizo, casi sin cuello, aunque con un bigote inmenso.
+
+La señora Potter era hermana de la señora Petunia Dursley, pero hacía años que no
+se veían. Sabían que los Potter tenían un hijo pequeño llamado Harry.
+
+A las afueras de la ciudad, una gran cantidad de gente vestida con capa
+cuchicheaba con agitación. Las lechuzas volaban a plena luz del día en todas
+direcciones, algo que casi nadie había visto jamás.
+
+Harry Potter fue aceptado como alumno en el colegio interno Hogwarts de magia y
+hechicería. Allí se convertiría en el Buscador del equipo de quidditch, el jugador
+más joven en un siglo. La profesora McGonagall le dijo que su padre habría estado
+orgulloso, porque había sido un excelente jugador de quidditch.
+
+Hagrid acompañó a Harry al banco de los magos, Gringotts, atendido por gnomos.
+Bajaron hasta la cámara setecientos trece, donde Hagrid recogió un sucio paquetito
+envuelto en papel marrón. En la tienda de Madame Malkin, túnicas para todas las
+ocasiones, Harry conoció a un muchacho pálido y de rostro puntiagudo, Draco Malfoy.
+
+La Piedra Filosofal estaba protegida por Fluffy, un enorme perro de tres cabezas,
+y por encantamientos de los profesores Sprout, Flitwick, McGonagall, Quirrell,
+Snape y del propio Dumbledore.

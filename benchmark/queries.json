@@ -1,0 +1,22 @@
+[
+  { "query": "¿Dónde vive la familia Dursley?", "relevantKeywords": ["Privet Drive", "número 4"] },
+  { "query": "¿A qué se dedica el señor Dursley en su trabajo?", "relevantKeywords": ["Grunnings", "taladros"] },
+  { "query": "¿Cómo es físicamente el señor Dursley?", "relevantKeywords": ["corpulento", "bigote", "sin cuello"] },
+  { "query": "¿Qué relación familiar existe entre los Dursley y los Potter?", "relevantKeywords": ["hermana", "Petunia", "Potter"] },
+  { "query": "¿Qué extraños sucesos ocurrieron ese día con las lechuzas?", "relevantKeywords": ["lechuzas", "volando", "luz del día"] },
+  { "query": "¿Quién apareció a medianoche en Privet Drive?", "relevantKeywords": ["medianoche", "Dumbledore", "Privet Drive"] },
+  { "query": "¿Qué es un muggle?", "relevantKeywords": ["muggle", "muggles"] },
+  { "query": "¿Cómo se llama el banco de los magos y quiénes lo atienden?", "relevantKeywords": ["Gringotts", "gnomo", "gnomos"] },
+  { "query": "¿Qué había en la cámara setecientos trece de Gringotts?", "relevantKeywords": ["setecientos trece", "713", "paquetito"] },
+  { "query": "¿Quién acompañó a Harry a Gringotts?", "relevantKeywords": ["Hagrid", "Gringotts"] },
+  { "query": "¿Dónde compró Harry su uniforme de Hogwarts?", "relevantKeywords": ["Madame Malkin", "túnicas"] },
+  { "query": "¿Qué posición jugó Harry Potter en el equipo de quidditch?", "relevantKeywords": ["Buscador", "buscador", "quidditch"] },
+  { "query": "¿Cuántos años llevaban los Gryffindor sin ganar la copa de quidditch?", "relevantKeywords": ["copa", "quidditch", "Charlie"] },
+  { "query": "¿Qué desafío le propuso Malfoy a Harry Potter?", "relevantKeywords": ["duelo", "magos", "salón de los trofeos"] },
+  { "query": "¿Qué nombre tiene el perro de tres cabezas que custodia la piedra?", "relevantKeywords": ["Fluffy"] },
+  { "query": "¿Qué profesores ayudaron a proteger la Piedra Filosofal?", "relevantKeywords": ["Snape", "McGonagall", "Quirrell", "Dumbledore", "Flitwick", "Sprout"] },
+  { "query": "¿Cómo se llama la escuela de magia a la que va Harry?", "relevantKeywords": ["Hogwarts"] },
+  { "query": "¿Qué encontraron en la cabaña de Hagrid relacionado con la Piedra?", "relevantKeywords": ["Piedra Filosofal", "cabaña", "Hagrid"] },
+  { "query": "¿Cómo se llama el muchacho pálido que conoció Harry en la tienda de túnicas?", "relevantKeywords": ["Malfoy", "pálido", "escabel"] },
+  { "query": "¿Qué dijo la profesora McGonagall sobre el padre de Harry?", "relevantKeywords": ["padre", "orgulloso", "quidditch", "McGonagall"] }
+]

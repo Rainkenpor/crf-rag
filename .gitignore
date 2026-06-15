@@ -1,0 +1,24 @@
+# Node / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Modelos / caché
+.cache/
+models/
+
+# Datos con copyright (no subir libros/PDFs)
+*.pdf
+benchmark/*.txt
+!benchmark/sample.txt
+
+# OS
+.DS_Store
+Thumbs.db
